@@ -1,0 +1,10 @@
+.bage {
+  display: flex;
+  gap: 20px;
+}
+.colum {
+    background-color: rgba(250, 235, 215, 0.603);
+  border: 1px solid #010300;
+  padding: 20px;
+  text-align: center;
+}

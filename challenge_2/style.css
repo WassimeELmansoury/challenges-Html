@@ -1,0 +1,37 @@
+body {
+    background: #ffffff;
+    font-family: Cambria, Cochin, Georgia, serif;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.CarteProfil {
+    background: rgba(0, 0, 0, 0.381);
+    padding: 20px;
+    text-align: center;
+    width: 350px;
+    height: 500px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.name {
+    font-size: 27px;
+    font-weight:bolder;
+    margin-top: 50px;
+}
+.job {
+    font-size: 20px;
+    color: #1b0707;
+}
+.desc {
+    font-size: 16px;
+    color:rgb(255, 255, 255) ;
+    margin-top: 55px;
+    line-height: 1.4;
+    padding: 0 10px;
+}
